@@ -5,6 +5,9 @@ Extensión del proyecto #59 ([`PROBLEMA.md`](PROBLEMA.md), contexto para agentes
 [`../problema/readme.md`](../problema/readme.md) y no se modificó; tampoco el código
 Erlang.
 
+> **¿Solo quieres usarlo?** Lee el manual de usuario: [`MANUAL.md`](MANUAL.md).
+> Guion de demostración: [`DEMO.md`](DEMO.md).
+
 ## 1. Objetivo
 
 El gemelo es el **modelo lógico** de la tienda: hechos que reflejan su estado y reglas
@@ -105,6 +108,7 @@ gemelo/
 │   ├── PROMPT_STITCH.md     prompt usado en Google Stitch
 │   ├── stitch.zip, stitch/  exportación de Stitch (5 pantallas + sistema de diseño)
 │   └── evidencias/          capturas de la aplicación real
+├── MANUAL.md            manual de usuario
 └── DEMO.md              guion de demostración
 ```
 
