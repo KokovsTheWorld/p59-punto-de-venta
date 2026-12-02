@@ -1,0 +1,514 @@
+<!DOCTYPE html><html lang="es-MX"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticket t03 — Gemelo digital POS #59</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'petroleo': '#0F4C5C',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4E6168',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CFE3EB',
+        'light-on-secondary-container': '#192A30',
+        'light-tertiary': '#482700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEE0',
+        'light-on-tertiary-container': '#492901',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#690005',
+        'light-background': '#F3F4F5',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F3F4F5',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F9FA',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'light-sabido': '#475569',
+        'light-on-sabido': '#FFFFFF',
+        'light-sabido-container': '#E2E8F0',
+        'light-on-sabido-container': '#1E293B',
+        'light-inferido': '#1D4ED8',
+        'light-on-inferido': '#FFFFFF',
+        'light-inferido-container': '#DBEAFE',
+        'light-on-inferido-container': '#1E3A8A',
+        'light-duda': '#6D28D9',
+        'light-on-duda': '#FFFFFF',
+        'light-duda-container': '#EDE9FE',
+        'light-on-duda-container': '#4C1D95',
+        'light-correcto': '#15803D',
+        'light-on-correcto': '#FFFFFF',
+        'light-correcto-container': '#DCFCE7',
+        'light-on-correcto-container': '#14532D',
+        'light-advertencia': '#B45309',
+        'light-on-advertencia': '#FFFFFF',
+        'light-advertencia-container': '#FEF3C7',
+        'light-on-advertencia-container': '#78350F',
+        'light-critico': '#BA1A1A',
+        'light-on-critico': '#FFFFFF',
+        'light-critico-container': '#FFDAD6',
+        'light-on-critico-container': '#690005',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#DCF5FF',
+        'dark-secondary': '#B6CAD2',
+        'dark-on-secondary': '#21333A',
+        'dark-secondary-container': '#394C53',
+        'dark-on-secondary-container': '#E0F4FD',
+        'dark-tertiary': '#F3BC87',
+        'dark-on-tertiary': '#492901',
+        'dark-tertiary-container': '#623D13',
+        'dark-on-tertiary-container': '#FFDCBE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#0C0F10',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#191C1D',
+        'dark-surface-container-low': '#1D2021',
+        'dark-surface-container': '#242728',
+        'dark-surface-container-high': '#2E3132',
+        'dark-surface-container-highest': '#37393B',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#191C1D',
+        'dark-inverse-primary': '#0F4C5C',
+        'dark-sabido': '#94A3B8',
+        'dark-on-sabido': '#0F172A',
+        'dark-sabido-container': '#334155',
+        'dark-on-sabido-container': '#F1F5F9',
+        'dark-inferido': '#93C5FD',
+        'dark-on-inferido': '#1E3A8A',
+        'dark-inferido-container': '#1E3A8A',
+        'dark-on-inferido-container': '#DBEAFE',
+        'dark-duda': '#C4B5FD',
+        'dark-on-duda': '#2E1065',
+        'dark-duda-container': '#4C1D95',
+        'dark-on-duda-container': '#EDE9FE',
+        'dark-correcto': '#86EFAC',
+        'dark-on-correcto': '#052E16',
+        'dark-correcto-container': '#14532D',
+        'dark-on-correcto-container': '#DCFCE7',
+        'dark-advertencia': '#FCD34D',
+        'dark-on-advertencia': '#451A03',
+        'dark-advertencia-container': '#78350F',
+        'dark-on-advertencia-container': '#FEF3C7',
+        'dark-critico': '#FFB4AB',
+        'dark-on-critico': '#690005',
+        'dark-critico-container': '#93000A',
+        'dark-on-critico-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top App Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-8 h-8 rounded bg-petroleo text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+          </div>
+          <div class="min-w-0">
+            <h1 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface truncate">Gemelo digital — Punto de venta #59</h1>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Ahora: día 2, 00:35</p>
+          </div>
+        </div>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xs">
+          <a href="../tablero-general/TableroGeneral.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Tablero</a>
+          <a href="../detalle-ticket/DetalleTicket.html" aria-current="page" class="px-gutter-md py-gutter-xs rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg">Tickets</a>
+          <a href="../detalle-corte/DetalleCorte.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Cortes</a>
+          <a href="../explicacion-logica/ExplicacionLogica.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Explicación</a>
+          <a href="../consultas-gemelo/ConsultasGemelo.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Preguntas</a>
+        </nav>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="document.documentElement.classList.toggle(&#39;dark&#39;)" aria-label="Alternar modo claro u oscuro" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">contrast</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg pb-24 md:pb-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Ticket Header Card -->
+      <section class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Ticket t03</h2>
+            <span data-component-id="badge-desconocido" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-duda-container dark:bg-dark-duda-container text-light-on-duda-container dark:text-dark-on-duda-container border-2 border-dashed border-light-duda dark:border-dark-duda">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">help</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">NO SE SABE — pendiente de revisión</span>
+            </span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+            Sucursal 1 (Tijuana, franja fronteriza) · Caja <span class="font-mono">c2</span> · Turno <span class="font-mono">tu2_c2</span> · Cajero <span class="font-mono">fer</span> · Abierto el <span class="font-mono">día 2, 00:22</span>
+          </p>
+        </div>
+
+        <a href="../explicacion-logica/ExplicacionLogica.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface font-label text-label-lg hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_tree</span>
+          <span data-design-text-token="label-lg">Ver explicación completa</span>
+        </a>
+      </section>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <!-- Left 7 cols -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <!-- Partidas -->
+          <details open class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <summary class="px-gutter-md py-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant cursor-pointer flex items-center justify-between">
+              <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Partidas</span>
+              <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">3 artículos</span>
+            </summary>
+            <div class="overflow-x-auto">
+              <table class="w-full border-collapse text-left">
+                <thead>
+                  <tr class="border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low">
+                    <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Producto</th>
+                    <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-right">Cant.</th>
+                    <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-right">Precio</th>
+                    <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-right">Descuento</th>
+                    <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-right">Base</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant tabular-nums">
+                  <tr>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md">Cable USB-C blindado</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">2</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$120.00</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right text-light-correcto dark:text-dark-correcto">−$24.00</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$216.00</td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md">Adaptador HDMI 4K</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">1</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$95.50</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$0.00</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$95.50</td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-md">Funda protectora</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">1</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$37.00</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$0.00</td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$37.00</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+
+          <!-- Descuentos -->
+          <details open class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <summary class="px-gutter-md py-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant cursor-pointer flex items-center justify-between">
+              <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Descuentos</span>
+              <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">1 aplicado · 1 descartado</span>
+            </summary>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="rounded border border-light-correcto dark:border-dark-correcto bg-light-correcto-container dark:bg-dark-correcto-container p-gutter-sm flex items-start justify-between gap-gutter-sm">
+                <div class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-light-on-correcto-container dark:text-dark-on-correcto-container mt-0.5" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-label text-label-lg text-light-on-correcto-container dark:text-dark-on-correcto-container">Promo 10 % en accesorios USB-C</p>
+                    <p class="font-body text-body-md text-light-on-correcto-container dark:text-dark-on-correcto-container">Aplicado (−$24.00) · Regla: promo_accesorio_vigente/2</p>
+                  </div>
+                </div>
+                <span class="font-label text-label-md text-light-on-correcto-container dark:text-dark-on-correcto-container shrink-0">Aplicado</span>
+              </div>
+
+              <div class="rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container p-gutter-sm flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <p class="font-label text-label-lg line-through text-light-on-surface-variant dark:text-dark-on-surface-variant">Cupón CLIENTE_FRECUENTE (−$35.00)</p>
+                  <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Descartado</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Razón: el ticket no tiene cliente identificado antes del primer cobro.</p>
+                <p class="font-body text-body-md text-light-on-duda-container dark:text-dark-on-duda-container flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">key</span>
+                  <span>Qué falta: registro de membresía emitido antes de <span class="font-mono tabular-nums">día 2, 00:24</span> (cajero).</span>
+                </p>
+              </div>
+            </div>
+          </details>
+
+          <!-- Impuestos -->
+          <details open class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <summary class="px-gutter-md py-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant cursor-pointer flex items-center justify-between">
+              <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Impuestos</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-sm bg-light-duda-container dark:bg-dark-duda-container text-light-on-duda-container dark:text-dark-on-duda-container border border-dashed border-light-duda dark:border-dark-duda font-label text-label-md">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">help</span>
+                <span>Tasa dudosa: 8 % o 16 %</span>
+              </span>
+            </summary>
+            <div class="p-gutter-md flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm text-body-md">
+                <span class="text-light-on-surface-variant dark:text-dark-on-surface-variant">Instante que decide la tasa:</span>
+                <span class="font-mono text-mono-md tabular-nums text-light-on-surface dark:text-dark-on-surface">día 2, 00:24 (envío de primer cobro)</span>
+              </div>
+              <div class="overflow-x-auto rounded border border-light-outline-variant dark:border-dark-outline-variant">
+                <table class="w-full border-collapse text-left">
+                  <thead>
+                    <tr class="border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low">
+                      <th class="px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Método de redondeo (8 %)</th>
+                      <th class="px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-right">IVA calculado</th>
+                      <th class="px-gutter-md py-gutter-xs font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-right">Total ticket</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant tabular-nums">
+                    <tr>
+                      <td class="px-gutter-md py-gutter-xs font-body text-body-md">Redondeo por partida</td>
+                      <td class="px-gutter-md py-gutter-xs font-mono text-mono-md text-right">$27.88</td>
+                      <td class="px-gutter-md py-gutter-xs font-mono text-mono-md text-right">$376.38</td>
+                    </tr>
+                    <tr>
+                      <td class="px-gutter-md py-gutter-xs font-body text-body-md">Redondeo por total</td>
+                      <td class="px-gutter-md py-gutter-xs font-mono text-mono-md text-right">$27.88</td>
+                      <td class="px-gutter-md py-gutter-xs font-mono text-mono-md text-right">$376.38</td>
+                    </tr>
+                    <tr class="bg-light-surface-container-low dark:bg-dark-surface-container-low">
+                      <td class="px-gutter-md py-gutter-xs font-label text-label-md" colspan="2">Diferencia en centavos (partida vs. total)</td>
+                      <td class="px-gutter-md py-gutter-xs font-mono text-mono-md text-right">$0.00 (0 centavos)</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+
+          <!-- Pagos & Intentos de cobro -->
+          <details open class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+            <summary class="px-gutter-md py-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant cursor-pointer flex items-center justify-between">
+              <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Pagos e intentos de cobro</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-sm bg-light-advertencia-container dark:bg-dark-advertencia-container text-light-on-advertencia-container dark:text-dark-on-advertencia-container font-label text-label-md">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">warning</span>
+                <span>Posible doble cargo</span>
+              </span>
+            </summary>
+            <div class="p-gutter-md flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <div class="rounded border border-light-outline-variant dark:border-dark-outline-variant p-gutter-sm">
+                  <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Efectivo (MXN)</p>
+                  <p class="font-headline text-title-lg font-mono tabular-nums">$200.00</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">En custodia de caja</p>
+                </div>
+                <div class="rounded border-2 border-dashed border-light-duda dark:border-dark-duda bg-light-duda-container dark:bg-dark-duda-container p-gutter-sm">
+                  <p class="font-label text-label-md text-light-on-duda-container dark:text-dark-on-duda-container">Tarjeta bancaria (MXN)</p>
+                  <p class="font-headline text-title-lg font-mono tabular-nums text-light-on-duda-container dark:text-dark-on-duda-container">$176.38</p>
+                  <p class="font-body text-body-md text-light-on-duda-container dark:text-dark-on-duda-container">Solicitada — sin confirmación</p>
+                </div>
+              </div>
+
+              <!-- Intentos agrupados por clave -->
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Intentos de cobro agrupados por CLAVE</h3>
+                <div class="rounded border border-light-outline-variant dark:border-dark-outline-variant p-gutter-sm flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-mono text-mono-md font-semibold">Clave k03</span>
+                    <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-sm bg-light-inferido-container dark:bg-dark-inferido-container text-light-on-inferido-container dark:text-dark-on-inferido-container font-label text-label-md">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">settings</span>
+                      <span>Un solo cobro repetido</span>
+                    </span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Envíos <span class="font-mono">e31</span> (sin respuesta) y <span class="font-mono">e32</span> (silencio) comparten clave de idempotencia.</p>
+                </div>
+
+                <div class="rounded border border-light-advertencia dark:border-dark-advertencia bg-light-advertencia-container dark:bg-dark-advertencia-container p-gutter-sm flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-mono text-mono-md font-semibold text-light-on-advertencia-container dark:text-dark-on-advertencia-container">Clave k03b</span>
+                    <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-advertencia-container dark:text-dark-on-advertencia-container font-label text-label-md">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">warning</span>
+                      <span>Cobro distinto</span>
+                    </span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-advertencia-container dark:text-dark-on-advertencia-container">Envío <span class="font-mono">e33</span> (silencio) abrió clave nueva: posible doble cargo al cliente.</p>
+                </div>
+              </div>
+
+              <!-- Timbrado -->
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-label text-label-lg">Estado de timbrado CFDI</span>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-duda-container dark:bg-dark-duda-container text-light-on-duda-container dark:text-dark-on-duda-container border border-dashed border-light-duda dark:border-dark-duda font-label text-label-md">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">help</span>
+                  <span>Pendiente (espera cobro)</span>
+                </span>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- Right 5 cols: Timeline, Decisión, Qué falta -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <!-- Decisión del gemelo -->
+          <section class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Decisión del gemelo</h3>
+            <p class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+              Veredicto: <strong>No se sabe</strong> si la venta ocurrió. No se puede confirmar ni descartar el cargo con tarjeta.
+            </p>
+            <ol class="list-decimal list-inside flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <li>Retener mercancía hasta confirmar respuesta del banco.</li>
+              <li>Resguardar los $200.00 MXN en efectivo bajo custodia.</li>
+              <li>Consultar al banco adquirente por las claves <span class="font-mono">k03</span> y <span class="font-mono">k03b</span>.</li>
+              <li>No reintentar el cobro con una clave nueva.</li>
+            </ol>
+          </section>
+
+          <!-- Qué falta para resolverlo -->
+          <section class="rounded-lg bg-light-duda-container dark:bg-dark-duda-container border-2 border-dashed border-light-duda dark:border-dark-duda p-gutter-md flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-lg text-light-on-duda-container dark:text-dark-on-duda-container flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">key</span>
+              <span>Qué falta para resolverlo</span>
+            </h3>
+            <div class="rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest p-gutter-sm border border-light-duda dark:border-dark-duda flex flex-col gap-gutter-xs">
+              <p class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Confirmación de liquidación o rechazo para k03 y k03b</p>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Quién puede darlo: <strong>Banco adquirente</strong> (conciliación de terminal).</p>
+            </div>
+            <div class="rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest p-gutter-sm border border-light-duda dark:border-dark-duda flex flex-col gap-gutter-xs">
+              <p class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Confirmación de horario/zona para tasa IVA</p>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Quién puede darlo: <strong>Bitácora de sucursal Otay</strong>.</p>
+            </div>
+          </section>
+
+          <!-- Línea de tiempo -->
+          <section class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Línea de tiempo de eventos</h3>
+            <ul class="flex flex-col gap-gutter-sm border-l-2 border-light-outline-variant dark:border-dark-outline-variant pl-gutter-md tabular-nums">
+              <li>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">[día 2, 00:22]</span>
+                <p class="font-body text-body-md">Se abre el ticket <span class="font-mono">t03</span> en caja <span class="font-mono">c2</span>.</p>
+              </li>
+              <li>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">[día 2, 00:23]</span>
+                <p class="font-body text-body-md">Se reciben <span class="font-mono">$200.00</span> en efectivo (custodia).</p>
+              </li>
+              <li>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">[día 2, 00:24]</span>
+                <p class="font-body text-body-md">Se envía el cobro <span class="font-mono">e31</span> (clave <span class="font-mono">k03</span>) — sin respuesta.</p>
+              </li>
+              <li>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">[día 2, 00:25]</span>
+                <p class="font-body text-body-md">Se reintenta <span class="font-mono">e32</span> con clave <span class="font-mono">k03</span> — silencio.</p>
+              </li>
+              <li>
+                <span class="font-mono text-mono-sm text-light-on-advertencia-container dark:text-dark-on-advertencia-container">[día 2, 00:27]</span>
+                <p class="font-body text-body-md">Se envía <span class="font-mono">e33</span> con clave nueva <span class="font-mono">k03b</span> — silencio.</p>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Navegación móvil" class="md:hidden sticky bottom-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-5">
+      <a href="../tablero-general/TableroGeneral.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+        <span>Tablero</span>
+      </a>
+      <a href="../detalle-ticket/DetalleTicket.html" aria-current="page" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-primary dark:text-dark-primary font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+        <span>Tickets</span>
+      </a>
+      <a href="../detalle-corte/DetalleCorte.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">point_of_sale</span>
+        <span>Cortes</span>
+      </a>
+      <a href="../explicacion-logica/ExplicacionLogica.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_tree</span>
+        <span>Explicación</span>
+      </a>
+      <a href="../consultas-gemelo/ConsultasGemelo.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">quiz</span>
+        <span>Preguntas</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

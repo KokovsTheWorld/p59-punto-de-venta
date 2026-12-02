@@ -1,0 +1,433 @@
+<!DOCTYPE html><html lang="es-MX"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle del corte — Gemelo digital POS #59</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'petroleo': '#0F4C5C',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4E6168',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CFE3EB',
+        'light-on-secondary-container': '#192A30',
+        'light-tertiary': '#482700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEE0',
+        'light-on-tertiary-container': '#492901',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#690005',
+        'light-background': '#F3F4F5',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F3F4F5',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F9FA',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'light-sabido': '#475569',
+        'light-on-sabido': '#FFFFFF',
+        'light-sabido-container': '#E2E8F0',
+        'light-on-sabido-container': '#1E293B',
+        'light-inferido': '#1D4ED8',
+        'light-on-inferido': '#FFFFFF',
+        'light-inferido-container': '#DBEAFE',
+        'light-on-inferido-container': '#1E3A8A',
+        'light-duda': '#6D28D9',
+        'light-on-duda': '#FFFFFF',
+        'light-duda-container': '#EDE9FE',
+        'light-on-duda-container': '#4C1D95',
+        'light-correcto': '#15803D',
+        'light-on-correcto': '#FFFFFF',
+        'light-correcto-container': '#DCFCE7',
+        'light-on-correcto-container': '#14532D',
+        'light-advertencia': '#B45309',
+        'light-on-advertencia': '#FFFFFF',
+        'light-advertencia-container': '#FEF3C7',
+        'light-on-advertencia-container': '#78350F',
+        'light-critico': '#BA1A1A',
+        'light-on-critico': '#FFFFFF',
+        'light-critico-container': '#FFDAD6',
+        'light-on-critico-container': '#690005',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#DCF5FF',
+        'dark-secondary': '#B6CAD2',
+        'dark-on-secondary': '#21333A',
+        'dark-secondary-container': '#394C53',
+        'dark-on-secondary-container': '#E0F4FD',
+        'dark-tertiary': '#F3BC87',
+        'dark-on-tertiary': '#492901',
+        'dark-tertiary-container': '#623D13',
+        'dark-on-tertiary-container': '#FFDCBE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#0C0F10',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#191C1D',
+        'dark-surface-container-low': '#1D2021',
+        'dark-surface-container': '#242728',
+        'dark-surface-container-high': '#2E3132',
+        'dark-surface-container-highest': '#37393B',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#191C1D',
+        'dark-inverse-primary': '#0F4C5C',
+        'dark-sabido': '#94A3B8',
+        'dark-on-sabido': '#0F172A',
+        'dark-sabido-container': '#334155',
+        'dark-on-sabido-container': '#F1F5F9',
+        'dark-inferido': '#93C5FD',
+        'dark-on-inferido': '#1E3A8A',
+        'dark-inferido-container': '#1E3A8A',
+        'dark-on-inferido-container': '#DBEAFE',
+        'dark-duda': '#C4B5FD',
+        'dark-on-duda': '#2E1065',
+        'dark-duda-container': '#4C1D95',
+        'dark-on-duda-container': '#EDE9FE',
+        'dark-correcto': '#86EFAC',
+        'dark-on-correcto': '#052E16',
+        'dark-correcto-container': '#14532D',
+        'dark-on-correcto-container': '#DCFCE7',
+        'dark-advertencia': '#FCD34D',
+        'dark-on-advertencia': '#451A03',
+        'dark-advertencia-container': '#78350F',
+        'dark-on-advertencia-container': '#FEF3C7',
+        'dark-critico': '#FFB4AB',
+        'dark-on-critico': '#690005',
+        'dark-critico-container': '#93000A',
+        'dark-on-critico-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top App Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-8 h-8 rounded bg-petroleo text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+          </div>
+          <div class="min-w-0">
+            <h1 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface truncate">Gemelo digital — Punto de venta #59</h1>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Ahora: día 2, 00:35</p>
+          </div>
+        </div>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xs">
+          <a href="../tablero-general/TableroGeneral.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Tablero</a>
+          <a href="../detalle-ticket/DetalleTicket.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Tickets</a>
+          <a href="../detalle-corte/DetalleCorte.html" aria-current="page" class="px-gutter-md py-gutter-xs rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg">Cortes</a>
+          <a href="../explicacion-logica/ExplicacionLogica.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Explicación</a>
+          <a href="../consultas-gemelo/ConsultasGemelo.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Preguntas</a>
+        </nav>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="document.documentElement.classList.toggle(&#39;dark&#39;)" aria-label="Alternar modo claro u oscuro" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">contrast</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg pb-24 md:pb-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Header & Turno Selector -->
+      <section class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Corte del turno tu2_c2 (caja 2)</h2>
+            <span data-component-id="badge-desconocido" data-component-type="badge" data-component-variant="status" role="status" class="w-fit inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-duda-container dark:bg-dark-duda-container text-light-on-duda-container dark:text-dark-on-duda-container border-2 border-dashed border-light-duda dark:border-dark-duda">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">help</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">NO SE SABE TODAVÍA — venta en proceso t03</span>
+            </span>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <a href="#variante-no-cuadra" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded border border-light-critico dark:border-dark-critico bg-light-critico-container dark:bg-dark-critico-container text-light-on-critico-container dark:text-dark-on-critico-container font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">error</span>
+              <span>Ver variante: tu2_c1 (No cuadra)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Dos datos destacados -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-md flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[24px] text-light-advertencia dark:text-dark-advertencia" aria-hidden="true">lock</span>
+            <div>
+              <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">¿Se puede cerrar?</p>
+              <p class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">No</p>
+            </div>
+          </div>
+          <div class="rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-md flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[24px] text-light-correcto dark:text-dark-correcto" aria-hidden="true">verified_user</span>
+            <div>
+              <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">¿La cajera puede irse?</p>
+              <p class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">Sí, entregando la custodia al gerente</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Two Columns: PESOS (MXN) & DÓLARES (USD) — never summed together -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg" aria-label="Estados de cuenta por moneda">
+        <!-- PESOS (MXN) -->
+        <article class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden flex flex-col">
+          <header class="px-gutter-md py-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+            <h3 class="font-headline text-title-lg">PESOS (MXN)</h3>
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Moneda nacional</span>
+          </header>
+          <table class="w-full border-collapse text-left tabular-nums">
+            <tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant">
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">Fondo inicial</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$500.00</td></tr>
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">+ Efectivo de ventas</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$240.00</td></tr>
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">− Vuelto calculado</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">−$26.50</td></tr>
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">− Devoluciones</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$0.00</td></tr>
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">− Retiros</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$0.00</td></tr>
+              <tr class="bg-light-surface-container-low dark:bg-dark-surface-container-low font-semibold">
+                <td class="px-gutter-md py-gutter-sm font-label text-label-lg">= Esperado</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$713.50</td>
+              </tr>
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">Contado en gaveta</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">$913.66</td></tr>
+              <tr class="bg-light-duda-container dark:bg-dark-duda-container">
+                <td class="px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-duda-container dark:text-dark-on-duda-container">Diferencia</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right font-semibold text-light-on-duda-container dark:text-dark-on-duda-container">+$200.16</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <!-- DÓLARES (USD) -->
+        <article class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden flex flex-col">
+          <header class="px-gutter-md py-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+            <h3 class="font-headline text-title-lg">DÓLARES (USD)</h3>
+            <span class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Divisa separada</span>
+          </header>
+          <table class="w-full border-collapse text-left tabular-nums">
+            <tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant">
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">Fondo inicial</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">US$20.00</td></tr>
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">+ Efectivo de ventas</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">US$12.00</td></tr>
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">− Vuelto calculado</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">US$0.00</td></tr>
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">− Devoluciones</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">US$0.00</td></tr>
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">− Retiros</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">US$0.00</td></tr>
+              <tr class="bg-light-surface-container-low dark:bg-dark-surface-container-low font-semibold">
+                <td class="px-gutter-md py-gutter-sm font-label text-label-lg">= Esperado</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">US$32.00</td>
+              </tr>
+              <tr><td class="px-gutter-md py-gutter-sm font-body text-body-md">Contado en gaveta</td><td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right">US$32.00</td></tr>
+              <tr class="bg-light-correcto-container dark:bg-dark-correcto-container">
+                <td class="px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-correcto-container dark:text-dark-on-correcto-container">Diferencia</td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-right font-semibold text-light-on-correcto-container dark:text-dark-on-correcto-container">US$0.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+
+      <!-- Explicación de la diferencia + Comparación descartada -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <section class="lg:col-span-7 rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-title-lg">La diferencia se explica así (MXN)</h3>
+          <div class="flex flex-col gap-gutter-xs tabular-nums">
+            <div class="rounded border-2 border-dashed border-light-duda dark:border-dark-duda bg-light-duda-container dark:bg-dark-duda-container p-gutter-sm flex items-center justify-between">
+              <span class="font-label text-label-lg text-light-on-duda-container dark:text-dark-on-duda-container flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">help</span>
+                <span>Venta en proceso (t03)</span>
+              </span>
+              <span class="font-mono text-mono-md font-semibold text-light-on-duda-container dark:text-dark-on-duda-container">+$200.00</span>
+            </div>
+            <div class="rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container p-gutter-sm flex items-center justify-between">
+              <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Redondeo de vuelto</span>
+              <span class="font-mono text-mono-md">+$0.16</span>
+            </div>
+            <div class="rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-sm flex items-center justify-between">
+              <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Sin explicar</span>
+              <span class="font-mono text-mono-md">$0.00</span>
+            </div>
+          </div>
+
+          <h4 class="font-label text-label-lg pt-gutter-xs">Movimientos con ticket</h4>
+          <ul class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant text-body-md tabular-nums">
+            <li class="py-gutter-xs flex items-center justify-between"><span><a href="../detalle-ticket/DetalleTicket.html" class="font-mono text-light-primary dark:text-dark-primary hover:underline">t03</a> · Custodia efectivo</span><span class="font-mono">+$200.00</span></li>
+            <li class="py-gutter-xs flex items-center justify-between"><span><a href="../detalle-ticket/DetalleTicket.html" class="font-mono text-light-primary dark:text-dark-primary hover:underline">t04</a> · Venta efectivo</span><span class="font-mono">+$213.50</span></li>
+            <li class="py-gutter-xs flex items-center justify-between"><span><a href="../detalle-ticket/DetalleTicket.html" class="font-mono text-light-primary dark:text-dark-primary hover:underline">t05</a> · Venta dólares</span><span class="font-mono">US$12.00</span></li>
+          </ul>
+        </section>
+
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <!-- Caja aparte en ámbar -->
+          <aside class="rounded-lg border border-light-advertencia dark:border-dark-advertencia bg-light-advertencia-container dark:bg-dark-advertencia-container p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-on-advertencia-container dark:text-dark-on-advertencia-container mt-0.5 shrink-0" aria-hidden="true">balance</span>
+            <p class="font-body text-body-md text-light-on-advertencia-container dark:text-dark-on-advertencia-container tabular-nums">
+              <strong>Comparación descartada:</strong> convertir todo a pesos al tipo de cambio del cierre (<span class="font-mono">18.5500 MXN/USD</span>) daría una diferencia de <span class="font-mono">$26.50</span> que no existe.
+            </p>
+          </aside>
+
+          <!-- Ventas en proceso -->
+          <section class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-lg">Ventas en proceso</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="rounded border border-light-correcto dark:border-dark-correcto bg-light-correcto-container dark:bg-dark-correcto-container p-gutter-sm">
+                <p class="font-label text-label-md text-light-on-correcto-container dark:text-dark-on-correcto-container">Si t03 ocurre</p>
+                <p class="font-body text-body-md text-light-on-correcto-container dark:text-dark-on-correcto-container">Corte: <strong>Cuadra</strong></p>
+              </div>
+              <div class="rounded border border-light-advertencia dark:border-dark-advertencia bg-light-advertencia-container dark:bg-dark-advertencia-container p-gutter-sm">
+                <p class="font-label text-label-md text-light-on-advertencia-container dark:text-dark-on-advertencia-container">Si t03 no ocurre</p>
+                <p class="font-body text-body-md text-light-on-advertencia-container dark:text-dark-on-advertencia-container">Devolver $200.00 → <strong>Cuadra</strong></p>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface tabular-nums">
+              Conteo que haría cuadrar el corte: <strong class="font-mono">entre $712.50 y $714.50</strong>.
+            </p>
+            <h4 class="font-label text-label-lg pt-gutter-xs">Pasos recomendados</h4>
+            <ol class="list-decimal list-inside font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant flex flex-col gap-gutter-xs">
+              <li>No cerrar el turno todavía.</li>
+              <li>Resolver la venta en proceso <span class="font-mono">t03</span>.</li>
+              <li>Entregar el efectivo en custodia al gerente.</li>
+            </ol>
+          </section>
+        </div>
+      </div>
+
+      <!-- Variante del mismo componente: Corte que NO CUADRA (tu2_c1) -->
+      <section id="variante-no-cuadra" class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-critico dark:border-dark-critico p-gutter-md lg:p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <p class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Variante crítica del componente de corte</p>
+            <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Corte del turno tu2_c1 (caja 1)</h3>
+          </div>
+          <span data-component-id="badge-critico" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-critico-container dark:bg-dark-critico-container text-light-on-critico-container dark:text-dark-on-critico-container border border-light-critico dark:border-dark-critico">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">error</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">NO CUADRA — faltante sin explicar</span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-start">
+          <div class="rounded border border-light-critico dark:border-dark-critico bg-light-critico-container dark:bg-dark-critico-container p-gutter-md flex items-center justify-between tabular-nums">
+            <span class="font-label text-label-lg text-light-on-critico-container dark:text-dark-on-critico-container">Diferencia sin explicar (MXN)</span>
+            <span class="font-headline text-headline-md font-mono text-light-on-critico-container dark:text-dark-on-critico-container">−$50.00</span>
+          </div>
+          <div class="rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-md">
+            <h4 class="font-label text-label-lg mb-gutter-xs">Pasos obligatorios</h4>
+            <ol class="list-decimal list-inside font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant flex flex-col gap-gutter-xs">
+              <li>Recontar el efectivo físico con el gerente presente.</li>
+              <li>No atribuir el faltante al cajero (<span class="font-mono">ana</span>) sin investigar primero.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Navegación móvil" class="md:hidden sticky bottom-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-5">
+      <a href="../tablero-general/TableroGeneral.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+        <span>Tablero</span>
+      </a>
+      <a href="../detalle-ticket/DetalleTicket.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+        <span>Tickets</span>
+      </a>
+      <a href="../detalle-corte/DetalleCorte.html" aria-current="page" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-primary dark:text-dark-primary font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">point_of_sale</span>
+        <span>Cortes</span>
+      </a>
+      <a href="../explicacion-logica/ExplicacionLogica.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_tree</span>
+        <span>Explicación</span>
+      </a>
+      <a href="../consultas-gemelo/ConsultasGemelo.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">quiz</span>
+        <span>Preguntas</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

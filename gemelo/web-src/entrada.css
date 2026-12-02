@@ -1,0 +1,28 @@
+/* Hoja de entrada de Tailwind para la interfaz del gemelo (diseño de Google Stitch).
+   Las fuentes son locales (web/fonts/): la interfaz no depende de Internet. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('../fonts/instrument-sans.woff2') format('woff2'); }
+@font-face { font-family: 'Red Hat Text'; font-style: normal; font-weight: 500 700; font-display: swap;
+  src: url('../fonts/red-hat-text.woff2') format('woff2'); }
+@font-face { font-family: 'Source Code Pro'; font-style: normal; font-weight: 400 600; font-display: swap;
+  src: url('../fonts/source-code-pro.woff2') format('woff2'); }
+@font-face { font-family: 'Material Symbols Outlined'; font-style: normal; font-weight: 400; font-display: block;
+  src: url('../fonts/material-symbols-outlined.woff2') format('woff2'); }
+
+/* Igual que en la exportación de Stitch, más las propiedades de la fuente de iconos. */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined'; font-weight: normal; font-style: normal;
+  font-size: 24px; letter-spacing: normal; text-transform: none; word-wrap: normal;
+  -webkit-font-feature-settings: 'liga'; font-feature-settings: 'liga'; -webkit-font-smoothing: antialiased;
+  display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box;
+  overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+}
+
+@layer components {
+  /* Primera letra en mayúscula para etiquetas que llegan en minúscula desde Prolog. */
+  .mayuscula-inicial::first-letter { text-transform: uppercase; }
+}
