@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gemelo digital — Punto de venta #59</title>
+  <!-- Diseño: Google Stitch (design/stitch/). CSS compilado localmente
+       (scripts/construir_css.sh): sin CDN ni fuentes remotas. -->
+  <link rel="stylesheet" href="recursos/gemelo.css">
+  <script>
+    if (localStorage.getItem('gemelo-tema') === 'oscuro') document.documentElement.classList.add('dark');
+  </script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Barra superior (Stitch: Top App Bar) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#/tablero" class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-8 h-8 rounded bg-petroleo text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+          </div>
+          <div class="min-w-0">
+            <h1 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface truncate">Gemelo digital — Punto de venta #59</h1>
+            <p id="ahora" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Ahora: …</p>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal" id="nav-escritorio" class="hidden md:flex items-center gap-gutter-xs">
+          <a data-seccion="tablero" href="#/tablero">Tablero</a>
+          <a data-seccion="tickets" href="#/tickets">Tickets</a>
+          <a data-seccion="cortes" href="#/cortes">Cortes</a>
+          <a data-seccion="explicacion" href="#/explicacion">Explicación</a>
+          <a data-seccion="preguntas" href="#/preguntas">Preguntas</a>
+        </nav>
+
+        <button id="tema" type="button" aria-label="Alternar modo claro u oscuro" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">contrast</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="vista" class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg pb-24 md:pb-gutter-xl flex flex-col gap-gutter-lg" aria-live="polite">
+      <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Consultando al gemelo…</p>
+    </main>
+
+    <!-- Navegación inferior en celular -->
+    <nav aria-label="Navegación móvil" id="nav-movil" class="md:hidden sticky bottom-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-5">
+      <a data-seccion="tablero" href="#/tablero"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span><span>Tablero</span></a>
+      <a data-seccion="tickets" href="#/tickets"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span><span>Tickets</span></a>
+      <a data-seccion="cortes" href="#/cortes"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">point_of_sale</span><span>Cortes</span></a>
+      <a data-seccion="explicacion" href="#/explicacion"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_tree</span><span>Explicación</span></a>
+      <a data-seccion="preguntas" href="#/preguntas"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">quiz</span><span>Preguntas</span></a>
+    </nav>
+  </div>
+  <script src="recursos/app.js"></script>
+</body>
+</html>

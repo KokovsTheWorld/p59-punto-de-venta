@@ -1,0 +1,382 @@
+<!DOCTYPE html><html lang="es-MX"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preguntas al gemelo — Gemelo digital POS #59</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'petroleo': '#0F4C5C',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4E6168',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CFE3EB',
+        'light-on-secondary-container': '#192A30',
+        'light-tertiary': '#482700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEE0',
+        'light-on-tertiary-container': '#492901',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#690005',
+        'light-background': '#F3F4F5',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F3F4F5',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F9FA',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'light-sabido': '#475569',
+        'light-on-sabido': '#FFFFFF',
+        'light-sabido-container': '#E2E8F0',
+        'light-on-sabido-container': '#1E293B',
+        'light-inferido': '#1D4ED8',
+        'light-on-inferido': '#FFFFFF',
+        'light-inferido-container': '#DBEAFE',
+        'light-on-inferido-container': '#1E3A8A',
+        'light-duda': '#6D28D9',
+        'light-on-duda': '#FFFFFF',
+        'light-duda-container': '#EDE9FE',
+        'light-on-duda-container': '#4C1D95',
+        'light-correcto': '#15803D',
+        'light-on-correcto': '#FFFFFF',
+        'light-correcto-container': '#DCFCE7',
+        'light-on-correcto-container': '#14532D',
+        'light-advertencia': '#B45309',
+        'light-on-advertencia': '#FFFFFF',
+        'light-advertencia-container': '#FEF3C7',
+        'light-on-advertencia-container': '#78350F',
+        'light-critico': '#BA1A1A',
+        'light-on-critico': '#FFFFFF',
+        'light-critico-container': '#FFDAD6',
+        'light-on-critico-container': '#690005',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#DCF5FF',
+        'dark-secondary': '#B6CAD2',
+        'dark-on-secondary': '#21333A',
+        'dark-secondary-container': '#394C53',
+        'dark-on-secondary-container': '#E0F4FD',
+        'dark-tertiary': '#F3BC87',
+        'dark-on-tertiary': '#492901',
+        'dark-tertiary-container': '#623D13',
+        'dark-on-tertiary-container': '#FFDCBE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#0C0F10',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#191C1D',
+        'dark-surface-container-low': '#1D2021',
+        'dark-surface-container': '#242728',
+        'dark-surface-container-high': '#2E3132',
+        'dark-surface-container-highest': '#37393B',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#191C1D',
+        'dark-inverse-primary': '#0F4C5C',
+        'dark-sabido': '#94A3B8',
+        'dark-on-sabido': '#0F172A',
+        'dark-sabido-container': '#334155',
+        'dark-on-sabido-container': '#F1F5F9',
+        'dark-inferido': '#93C5FD',
+        'dark-on-inferido': '#1E3A8A',
+        'dark-inferido-container': '#1E3A8A',
+        'dark-on-inferido-container': '#DBEAFE',
+        'dark-duda': '#C4B5FD',
+        'dark-on-duda': '#2E1065',
+        'dark-duda-container': '#4C1D95',
+        'dark-on-duda-container': '#EDE9FE',
+        'dark-correcto': '#86EFAC',
+        'dark-on-correcto': '#052E16',
+        'dark-correcto-container': '#14532D',
+        'dark-on-correcto-container': '#DCFCE7',
+        'dark-advertencia': '#FCD34D',
+        'dark-on-advertencia': '#451A03',
+        'dark-advertencia-container': '#78350F',
+        'dark-on-advertencia-container': '#FEF3C7',
+        'dark-critico': '#FFB4AB',
+        'dark-on-critico': '#690005',
+        'dark-critico-container': '#93000A',
+        'dark-on-critico-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top App Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-8 h-8 rounded bg-petroleo text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+          </div>
+          <div class="min-w-0">
+            <h1 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface truncate">Gemelo digital — Punto de venta #59</h1>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Ahora: día 2, 00:35</p>
+          </div>
+        </div>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xs">
+          <a href="../tablero-general/TableroGeneral.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Tablero</a>
+          <a href="../detalle-ticket/DetalleTicket.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Tickets</a>
+          <a href="../detalle-corte/DetalleCorte.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Cortes</a>
+          <a href="../explicacion-logica/ExplicacionLogica.html" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors duration-state-change">Explicación</a>
+          <a href="../consultas-gemelo/ConsultasGemelo.html" aria-current="page" class="px-gutter-md py-gutter-xs rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg">Preguntas</a>
+        </nav>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="document.documentElement.classList.toggle(&#39;dark&#39;)" aria-label="Alternar modo claro u oscuro" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">contrast</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg pb-24 md:pb-gutter-xl flex flex-col gap-gutter-lg">
+      <div>
+        <h2 class="font-headline text-headline-lg">Preguntas al gemelo</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Cinco consultas directas sobre el estado actual del modelo lógico en Prolog.</p>
+      </div>
+
+      <!-- 5 Preguntas -->
+      <section class="flex flex-col gap-gutter-md" aria-label="Consultas del gemelo">
+        <!-- Pregunta 1 -->
+        <article class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="w-fit px-gutter-sm py-0.5 rounded-sm bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-md">Decisión</span>
+              <h3 class="font-headline text-title-lg">1. ¿Se puede cerrar el corte de la caja 2?</h3>
+            </div>
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;resp-1&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg shrink-0">
+              <span data-design-text-token="label-lg">Preguntar</span>
+            </button>
+          </div>
+          <div id="resp-1" class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <p class="font-headline text-title-md text-light-on-duda-container dark:text-dark-on-duda-container">No todavía: el turno tu2_c2 tiene la venta en proceso t03 sin confirmación bancaria.</p>
+            <pre class="rounded bg-light-surface-container dark:bg-dark-surface-container p-gutter-sm font-mono text-mono-sm overflow-x-auto">decide(tu2_c2, decision(corte, Veredicto, Datos, Pasos), Explicacion).</pre>
+            <a href="../explicacion-logica/ExplicacionLogica.html" class="w-fit font-label text-label-md text-light-primary dark:text-dark-primary hover:underline">Ver explicación completa →</a>
+          </div>
+        </article>
+
+        <!-- Pregunta 2 -->
+        <article class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="w-fit px-gutter-sm py-0.5 rounded-sm bg-light-inferido-container dark:bg-dark-inferido-container text-light-on-inferido-container dark:text-dark-on-inferido-container font-label text-label-md">Explicación</span>
+              <h3 class="font-headline text-title-lg">2. ¿Por qué el cupón no se aplicó al ticket 7?</h3>
+            </div>
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;resp-2&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg shrink-0">
+              <span data-design-text-token="label-lg">Preguntar</span>
+            </button>
+          </div>
+          <div id="resp-2" class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <p class="font-headline text-title-md text-light-on-advertencia-container dark:text-dark-on-advertencia-container">El cupón excede el tope máximo permitido para esa categoría en la sucursal Interior.</p>
+            <pre class="rounded bg-light-surface-container dark:bg-dark-surface-container p-gutter-sm font-mono text-mono-sm overflow-x-auto">decide(t07, decision(descuentos, Veredicto, Datos, Pasos), Explicacion).</pre>
+            <a href="../explicacion-logica/ExplicacionLogica.html" class="w-fit font-label text-label-md text-light-primary dark:text-dark-primary hover:underline">Ver explicación completa →</a>
+          </div>
+        </article>
+
+        <!-- Pregunta 3 -->
+        <article class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="w-fit px-gutter-sm py-0.5 rounded-sm bg-light-duda-container dark:bg-dark-duda-container text-light-on-duda-container dark:text-dark-on-duda-container font-label text-label-md">Todas las respuestas</span>
+              <h3 class="font-headline text-title-lg">3. ¿Qué tickets del turno siguen en duda?</h3>
+            </div>
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;resp-3&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg shrink-0">
+              <span data-design-text-token="label-lg">Preguntar</span>
+            </button>
+          </div>
+          <div id="resp-3" class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <p class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Siguen en duda 2 tickets: <span class="font-mono">t03</span> (cobro dudoso) y <span class="font-mono">t06</span> (tasa dudosa).</p>
+            <pre class="rounded bg-light-surface-container dark:bg-dark-surface-container p-gutter-sm font-mono text-mono-sm overflow-x-auto">findall(T, decide(T, decision(venta, no_se_sabe, _, _), _), Lista).</pre>
+            <a href="../explicacion-logica/ExplicacionLogica.html" class="w-fit font-label text-label-md text-light-primary dark:text-dark-primary hover:underline">Ver explicación completa →</a>
+          </div>
+        </article>
+
+        <!-- Pregunta 4 -->
+        <article class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="w-fit px-gutter-sm py-0.5 rounded-sm bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-md">La pregunta al revés</span>
+              <h3 class="font-headline text-title-lg">4. ¿Qué tendría que pasar para que proceda esa cancelación?</h3>
+            </div>
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;resp-4&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg shrink-0">
+              <span data-design-text-token="label-lg">Preguntar</span>
+            </button>
+          </div>
+          <div id="resp-4" class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <p class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">Falta la firma de autorización del gerente de sucursal sobre el ticket <span class="font-mono">t10</span>.</p>
+            <pre class="rounded bg-light-surface-container dark:bg-dark-surface-container p-gutter-sm font-mono text-mono-sm overflow-x-auto">falta_para(t10, decision(cancelacion, procede, _, _), Faltantes).</pre>
+            <a href="../explicacion-logica/ExplicacionLogica.html" class="w-fit font-label text-label-md text-light-primary dark:text-dark-primary hover:underline">Ver explicación completa →</a>
+          </div>
+        </article>
+
+        <!-- Pregunta 5: Hipótesis con tabla Antes / Después -->
+        <article class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-primary dark:border-dark-primary p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <span class="px-gutter-sm py-0.5 rounded-sm bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-md">Hipótesis</span>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-sm bg-light-correcto-container dark:bg-dark-correcto-container text-light-on-correcto-container dark:text-dark-on-correcto-container border border-light-correcto dark:border-dark-correcto font-label text-label-md">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified</span>
+                  <span>Hechos originales intactos</span>
+                </span>
+              </div>
+              <h3 class="font-headline text-title-lg">5. ¿Qué pasaría si el cobro dudoso resulta rechazado?</h3>
+            </div>
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;resp-5&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg shrink-0">
+              <span data-design-text-token="label-lg">Preguntar</span>
+            </button>
+          </div>
+          <div id="resp-5" class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+            <p class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">La venta t03 pasaría a «No ocurrida» y el corte de tu2_c2 pasaría a «Cuadra» al devolver la custodia.</p>
+            <div class="overflow-x-auto rounded border border-light-outline-variant dark:border-dark-outline-variant">
+              <table class="w-full border-collapse text-left">
+                <thead>
+                  <tr class="border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low">
+                    <th class="px-gutter-md py-gutter-xs font-label text-label-md">Entidad</th>
+                    <th class="px-gutter-md py-gutter-xs font-label text-label-md">Antes (real)</th>
+                    <th class="px-gutter-md py-gutter-xs font-label text-label-md">Después (hipótesis)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant">
+                  <tr>
+                    <td class="px-gutter-md py-gutter-xs font-body text-body-md">Venta de <span class="font-mono">t03</span></td>
+                    <td class="px-gutter-md py-gutter-xs font-label text-label-md text-light-on-duda-container dark:text-dark-on-duda-container">No se sabe</td>
+                    <td class="px-gutter-md py-gutter-xs font-label text-label-md text-light-on-advertencia-container dark:text-dark-on-advertencia-container">→ No ocurrida</td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-xs font-body text-body-md">Corte <span class="font-mono">tu2_c2</span></td>
+                    <td class="px-gutter-md py-gutter-xs font-label text-label-md text-light-on-duda-container dark:text-dark-on-duda-container">No se sabe</td>
+                    <td class="px-gutter-md py-gutter-xs font-label text-label-md text-light-on-correcto-container dark:text-dark-on-correcto-container">→ Cuadra</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <pre class="rounded bg-light-surface-container dark:bg-dark-surface-container p-gutter-sm font-mono text-mono-sm overflow-x-auto">hipotesis([rechazo(k03), rechazo(k03b)], decide(tu2_c2, decision(corte, V, _, _), E)).</pre>
+            <a href="../explicacion-logica/ExplicacionLogica.html" class="w-fit font-label text-label-md text-light-primary dark:text-dark-primary hover:underline">Ver explicación completa →</a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Footer note -->
+      <footer class="rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm text-center">
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          Las cinco preguntas usan las mismas reglas; ninguna tiene una función propia.
+        </p>
+      </footer>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Navegación móvil" class="md:hidden sticky bottom-0 z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-5">
+      <a href="../tablero-general/TableroGeneral.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+        <span>Tablero</span>
+      </a>
+      <a href="../detalle-ticket/DetalleTicket.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+        <span>Tickets</span>
+      </a>
+      <a href="../detalle-corte/DetalleCorte.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">point_of_sale</span>
+        <span>Cortes</span>
+      </a>
+      <a href="../explicacion-logica/ExplicacionLogica.html" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_tree</span>
+        <span>Explicación</span>
+      </a>
+      <a href="../consultas-gemelo/ConsultasGemelo.html" aria-current="page" class="py-gutter-sm flex flex-col items-center gap-0.5 text-light-primary dark:text-dark-primary font-label text-label-md">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">quiz</span>
+        <span>Preguntas</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>
